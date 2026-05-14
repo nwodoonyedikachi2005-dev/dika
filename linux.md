@@ -10,3 +10,5 @@ creating structue
 
 some linux notes 
 be consistent bitch 
+
+last update lets goooo 
