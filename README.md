@@ -3,3 +3,5 @@ i am learning devops cause i need money to fund my forex accounts
 my goal is to become a certified devops engineer 
 
 shit hard asl  
+
+update ive created the project so lets tweak a little 
