@@ -7,3 +7,6 @@ chown
 it is important cause its user friendly for a devops engineer
 
 creating structue
+
+some linux notes 
+be consistent bitch 
